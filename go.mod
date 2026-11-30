@@ -3,7 +3,7 @@ module maintenance-poc
 go 1.26.0
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	mvdan.cc/sh/v3 v3.14.1
 )
 
